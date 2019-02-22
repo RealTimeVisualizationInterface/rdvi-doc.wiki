@@ -1,15 +1,15 @@
-# GET /api/machines/   
-## returns    
-&nbsp;&nbsp;&nbsp;&nbsp;List of machines?   
+# Get list of machines
+returns list of machines? 
+GET /api/machines/   
+body not needed?  
 ```json
 {
 
 }
 ```
-
-# POST /api/machine/
-## effect   
+# Create new machine
 creates machine with specified values   
+POST /api/machine/
 ```json
 {
    "name": <name>
