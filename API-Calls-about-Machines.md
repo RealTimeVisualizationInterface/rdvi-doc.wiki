@@ -1,5 +1,5 @@
 # Get list of machines
-returns list of machines? 
+returns list of machines?    
 GET /api/machines/   
 body not needed?  
 ```json
